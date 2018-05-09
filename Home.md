@@ -22,6 +22,6 @@ Welcome to the Utsusu wiki!
 
 
 
-<h3>～Wiki籠りの君へ～</h3><br />
+<h1>～Wiki籠りの君へ～</h1><br />
 ここにはまだ書かれていないことが沢山あります！書き足していきましょう！
 <!-- honjo 777eita1116 taniguchi tanikouhei -->
