@@ -1,7 +1,10 @@
 <h1>Source treeは開いたらとりあえずフェッチ！<br />
 プルとかする前にとりあえずフェッチ！
 </h1>
-Welcome to the Utsusu wiki!
+Welcome to the Utsusu wiki!<br />
+
+<a href="https://twitter.com/TarrCake/status/993997590466248704">こんな考えがあったのか</a><br />
+<a href="https://unityroom.com/games/kagejittaika">ここで体験できる</a><br />
 
 <h2> 概要 </h2>
 <!-- ■■■■■ゲームの幹となる部分がここに書かれています。迷ったらまずここを見て、相談はそれから！■■■■■ -->
@@ -40,18 +43,7 @@ Playerを殺しに来ます
 ここにはまだ書かれていないことが沢山あります！書き足していきましょう！
 <!-- honjo 777eita1116 taniguchi tanikouhei -->
 <br /><br /><br />
-<a href="https://twitter.com/TarrCake/status/993997590466248704">こういうのにすりゃよかったのかも</a>
 
-
-<style type="text/css">
-.green{
-  position:fixed;
-  background:#00ff00;
-  bottom:0px;
-  right:0px;
-  width:100px;
-}
-</style>
 
 
 <div class="green">
