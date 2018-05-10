@@ -36,6 +36,6 @@ Playerを殺しに来ます
 <h1>～Wiki籠りの君へ～</h1><br />
 ここにはまだ書かれていないことが沢山あります！書き足していきましょう！
 <!-- honjo 777eita1116 taniguchi tanikouhei -->
-[こういうのにすればよかった](https://twitter.com/TarrCake/status/993997590466248704)
+<a href="https://twitter.com/TarrCake/status/993997590466248704">こういうのにすりゃよかったのかも</a>
 
 
