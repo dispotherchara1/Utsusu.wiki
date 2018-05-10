@@ -43,3 +43,17 @@ Playerを殺しに来ます
 <a href="https://twitter.com/TarrCake/status/993997590466248704">こういうのにすりゃよかったのかも</a>
 
 
+<style type="text/css">
+.green{
+  position:fixed;
+  background:#00ff00;
+  bottom:0px;
+  right:0px;
+  width:100px;
+}
+</style>
+
+
+<div class="green">
+<a href="#top">トップに戻る</a>
+</div>
