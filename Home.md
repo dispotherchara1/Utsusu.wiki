@@ -38,7 +38,7 @@ Unity5.6ではSpriteで画像をタイルすることができるようになり
 データが破損するかもしれません。しょうがないのでこのままめんどくさい方で続けます。<br/>
 
 <li><h2>チュートリアルステージの作り方</li></h2>
-ただただ一直線のコース。<img src="https://d.kuku.lu/5e59e8c66e" alt="チュートリアルステージ"><br />
+ただただ一直線のコース。<img src="https://tky-chat-work-appdata.s3-ap-northeast-1.amazonaws.com/uploadfile/70083/70083694/c9c62deecefd7cb9ee1964524f6e7a8d.dat?response-content-disposition=inline&response-content-type=image%2Fpng&x-amz-security-token=FQoDYXdzEIT%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaDH7NjXLDGg0OEGEjSiLBAxwokRPmnRYyIS1rTtFS42RKNi%2BtGDxOEcETyNaLVOLIssFKFoJw3967lhZ7zlFq%2BT7JCyt0RYdseLrT6f3r8oRKcM0AxbVxqdLkWevvHiZNBPAykHquh7Cm7I3s4gNwzn12qB7eXO0fcPz6MJkNaq7RFntMKmGUUOfNi0Uz3LRbEBza7WR0X2ycVjtI1hctGUIW1zKUaaSGBiiEd%2BdhtNpcS%2BDk1sDq%2BAYiJUQ1jlVcTzrgFNi9lZEeiOtFtCu8DUIxVhEnK43oUF%2BvuZeIrACM3dVrn%2FZ3kk8QYo%2F5Cy%2FVibpZW7G%2FyqWaUQAWm%2BSJeMBzjNZOFs2B4JVf3lqJGI2NtGThdB%2BZQV0c3sROfq7oTnpa97gbN3IaN8PgV%2BnYSJYjJZ3C%2B5NIN8tMeR61AUd6dNBoAiD8wuWPeaO2kwr9AUxey5Rb0yakDk1D%2FW63RR3CiOicPC6qUl%2FFvwg6ml7y1YbNsiOfyW1%2FpnMBSmTz%2FlFsrVXprbyPJ76H%2BLlg0PBBc%2BYZsgFrVrUhUrmab1E7p1a%2BdLTu2O0irQ8wMTUOpuLbzqBadJR6noPvasYAaojwdxEgUyljAGao0s4Pwte7KMCv7tcF&AWSAccessKeyId=ASIAIGN5RKIZ4VY6LL3Q&Expires=1526446246&Signature=%2BYro%2BOD5wlVZ%2BRZJNKmHexoejQg%3D" alt="チュートリアルステージ"><br />
 ゴールに到着で終了(ゴールはplayertagに触れたら発動)<br />
 
 <li><h2>チュートリアルScriptについて</h2></li>
