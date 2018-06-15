@@ -3,9 +3,9 @@
 あとコミットするときはちゃんとエラーを消して(コメントアウトでもいいよ)ください。
 </h1>
 Welcome to the Utsusu wiki!<br />
-
-<a href="https://twitter.com/TarrCake/status/993997590466248704">こんな考えがあったのか</a><br />
-<a href="https://unityroom.com/games/kagejittaika">ここで体験できる</a><br />
+<a href="http://ja.uncyclopedia.info/wiki/%E8%B2%B4%E9%87%8D%E3%81%AA%E3%81%94%E6%84%8F%E8%A6%8B%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99">貴重なご意見ありがとうございます。</a><br>
+<!-- <a href="https://twitter.com/TarrCake/status/993997590466248704">こんな考えがあったのか</a><br />
+<a href="https://unityroom.com/games/kagejittaika">ここで体験できる</a><br /> -->
 
 <h2> 概要 </h2>
 <!-- ■■■■■ゲームの幹となる部分がここに書かれています。迷ったらまずここを見て、相談はそれから！■■■■■ -->
